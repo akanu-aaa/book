@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>カテゴリー別おすすめ本 | Books Universe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <a href="./sousaku.html" class="back-btn">← トップへ戻る</a>
+      <div class="site-logo">Books Universe</div>
+    </header>
+
+    <!-- 7カテゴリー切り替え用ピル型ナビ -->
+    <nav class="pill-nav" aria-label="カテゴリー切り替え">
+      <button class="pill-btn" data-cat="new">新着・注目の本</button>
+      <button class="pill-btn" data-cat="novel">小説・物語</button>
+      <button class="pill-btn" data-cat="script">脚本・シナリオ</button>
+      <button class="pill-btn" data-cat="essay">詩・エッセイ</button>
+      <button class="pill-btn" data-cat="life">暮らし・趣味</button>
+      <button class="pill-btn" data-cat="mystery">ミステリー</button>
+      <button class="pill-btn" data-cat="business">ビジネス</button>
+    </nav>
+
+    <!-- カテゴリー内検索バー -->
+    <div class="search-box-wrap">
+      <input type="search" id="searchInput" class="search-input" placeholder="このカテゴリー内のタイトル・著者・キーワードで絞り込み">
+    </div>
+
+    <!-- 見出しエリア -->
+    <div class="page-header">
+      <h1 class="page-title"><span class="star">✦</span> <span id="currentTitle">新着・注目の本</span></h1>
+      <p class="page-desc" id="currentDesc"></p>
+    </div>
+
+    <!-- 20冊カード一覧 -->
+    <div class="book-grid" id="bookGrid"></div>
+  </div>
+
+  <script src="category.js"></script>
+  <script src="nav.js"></script>
+
+</body>
+</html>
