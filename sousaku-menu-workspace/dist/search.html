@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>本を探す | Books Universe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <a href="./sousaku.html" class="back-btn">← トップへ戻る</a>
+      <div class="site-logo">Books Universe</div>
+    </header>
+
+    <!-- 4つのピル型タブ -->
+    <nav class="pill-nav" aria-label="本を探す切り口メニュー">
+      <button class="pill-btn active" data-tab="genre">ジャンル・カテゴリー</button>
+      <button class="pill-btn" data-tab="mood">テーマ・気分で選ぶ</button>
+      <button class="pill-btn" data-tab="time">読了時間・ボリューム別</button>
+      <button class="pill-btn" data-tab="ranking">ランキング / 殿堂入り</button>
+    </nav>
+
+    <!-- 選択中カテゴリー内の絞り込み検索 -->
+    <div class="search-box-wrap">
+      <input type="search" id="searchInput" class="search-input" placeholder="タイトル・著者・キーワードで絞り込み（例：ミステリー、泣ける、2時間）">
+    </div>
+
+    <!-- 見出しエリア -->
+    <div class="page-header">
+      <h1 class="page-title"><span class="star">✦</span> <span id="currentTitle">ジャンル・カテゴリー</span></h1>
+      <p class="page-desc" id="currentDesc"></p>
+    </div>
+
+    <!-- 20冊カード一覧 -->
+    <div class="book-grid" id="bookGrid"></div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="nav.js"></script>
+</body>
+</html>
+

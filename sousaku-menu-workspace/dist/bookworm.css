@@ -1,0 +1,139 @@
+/* ルミの案内ボックス */
+.lumi-guide {
+  max-width: 780px;
+  margin: 0 auto 36px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 212, 121, 0.4);
+  border-radius: 24px;
+  padding: 22px 28px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.2);
+}
+
+.lumi-avatar-wrap {
+  flex-shrink: 0;
+  width: 108px;
+  height: 108px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid var(--accent-gold);
+  background: #fff;
+  box-shadow: 0 0 18px rgba(255, 212, 121, 0.45);
+}
+
+.lumi-avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.lumi-name {
+  font-size: 0.82rem;
+  font-weight: bold;
+  color: var(--accent-gold);
+  margin-bottom: 6px;
+  letter-spacing: 0.05em;
+}
+
+#lumiMessage {
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: var(--text-main);
+}
+
+/* 質問カード */
+.quiz-box {
+  max-width: 780px;
+  margin: 0 auto;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 24px;
+  padding: 32px 28px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  text-align: center;
+}
+
+.quiz-step {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  color: var(--accent-gold);
+  border: 1px solid var(--accent-gold);
+  border-radius: 999px;
+  padding: 3px 14px;
+  margin-bottom: 14px;
+}
+
+.quiz-question {
+  font-size: 1.3rem;
+  margin-bottom: 24px;
+}
+
+.quiz-options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.option-btn {
+  appearance: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: var(--text-main);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1.5px solid rgba(255, 255, 255, 0.3);
+  border-radius: 16px;
+  padding: 18px 16px;
+  transition: all 0.22s ease;
+}
+
+.option-btn:hover {
+  background: rgba(255, 255, 255, 0.22);
+  border-color: var(--accent-gold);
+  color: var(--accent-gold);
+  transform: translateY(-2px);
+}
+
+/* 診断結果エリア */
+.result-area {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.result-heading {
+  text-align: center;
+  font-size: 1.4rem;
+  color: var(--accent-gold);
+  margin-bottom: 28px;
+}
+
+.result-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.retry-wrap {
+  text-align: center;
+  margin-top: 36px;
+}
+
+@media (max-width: 720px) {
+  .lumi-guide {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+  .quiz-options {
+    grid-template-columns: 1fr;
+  }
+  .result-grid {
+    grid-template-columns: 1fr;
+  }
+}
